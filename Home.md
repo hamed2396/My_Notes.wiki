@@ -1,4 +1,8 @@
-![A](https://www.uplooder.net/files/01019156ff5b7ba313f108517c1dff99/Screen-Recording-20230909-192544-My-Notes.mp4.html)
+
+
+https://github.com/hamed2396/My_Notes/assets/86206868/1fbee090-1800-4592-813a-5de485f34501
+
+
 hello .this is my first professional app
 
 this app uses this features:
