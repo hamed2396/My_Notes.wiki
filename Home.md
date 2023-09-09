@@ -18,10 +18,18 @@ set layout manager
 
 **MVP**
 
+**Hilt**
+
 **RxJava**
 
 **Room db**
 
 **DataStore**
+
+**navigation component**
+
+**Rx binding**
+
+**View Binding** 
 
 and a little bit of coroutines
