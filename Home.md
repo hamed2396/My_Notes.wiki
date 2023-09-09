@@ -21,6 +21,7 @@ set layout manager
 **RxJava**
 
 **Room db**
- **Data Store**
+
+**Data Store**
 
 # and a little bit of coroutines
