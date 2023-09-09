@@ -22,6 +22,6 @@ set layout manager
 
 **Room db**
 
-**Data Store**
+**DataStore**
 
-# and a little bit of coroutines
+and a little bit of coroutines
